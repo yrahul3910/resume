@@ -159,7 +159,7 @@
             "TA (with 2 others) for 52 students for a graduate Automated Software Engineering course.",
             "TA (with 4 others) for 289 students for a graduate Software Engineering course."
           ],
-          "tags": ["ml_emp", "ta"]
+          "tags": ["hidden"]
         },
         {
           "position": "Graduate Teaching Assistant",
@@ -168,7 +168,7 @@
             "TA (with 3 others) for 97 students for a graduate Automated Software Engineering course.",
             "TA (with 4 others) for 233 students for a graduate Software Engineering course."
           ],
-          "tags": ["ml_emp", "ta"]
+          "tags": ["hidden"]
         },
         {
           "position": "Graduate Research Assistant",
@@ -177,7 +177,7 @@
             "\\textbf{Better, faster deep learning for SE:} Improved defect prediction by up to 123\\% (F-1 score), code smell detection by up to 30\\% (AUC)",
             "\\textbf{Semi-supervised learning:} Achieved state-of-the-art results on static code warnings analysis using 10\\% of the labels."
           ],
-          "tags": ["ml_emp", "ta"]
+          "tags": ["hidden"]
         },
         {
           "position": "Graduate Teaching Assistant",
@@ -185,7 +185,7 @@
           "details": [
             "TA (with 1 other) for 159 students for an undergraduate C and Software Tools course."
           ],
-          "tags": ["ml_emp", "ta"]
+          "tags": ["hidden"]
         }
       ]
     },
@@ -697,10 +697,6 @@
     },
     {
       "name": "Litestar",
-      "type": "Frameworks"
-    },
-    {
-      "name": "FastAPI",
       "type": "Frameworks"
     },
     {
