@@ -57,7 +57,7 @@
           "position": "Senior Data Scientist II",
           "dates": ["2026-10-04", null],
           "details": [
-            "Fine-tuned small structured-decision models to match LLM-baseline performance (macro-F1 92.7\\%) at 177 ms median latency on-device, after benchmarking 15 models across 6 tasks."
+            "Fine-tuned small structured-decision models to match LLM baselines (macro-F1 92.7\\%) at 177 ms median latency on-device, after benchmarking 15 models across 6 tasks. Migrated two tasks (~815k LLM calls/mo, ~1.8B tok/mo) to OpenAI Decisions API."
           ],
           "tags": ["ml_emp"]
         },
@@ -77,7 +77,7 @@
             "On a 3-person team, increased the share of drafts rated suitable for users by attorney reviewers from 40\\% to 86\\% for complaints and 59.2\\% to 76\\% for motions.",
             "Reduced customer-facing product runtime by 24.8\\% through LLM call profiling and parallelization.",
             "Built a contrastive-learning filter using InfoNCE with alignment and uniformity losses to remove unrelated legal passages from search results; median filtering latency of 12 ms across 40 queries.",
-            "Built team developer tooling: custom Python lint rules beyond \\texttt{ruff}'s set, enforced in CI; a Rust MITM proxy with request replay that teammates use to debug without waiting on upstream responses; and a web UI for visualizing intermediate agent steps.",
+            "Built team developer tooling: a Rust MITM proxy with request replay that teammates use to debug without waiting on upstream responses; custom Python lint rules beyond \\texttt{ruff}'s set, enforced in CI; and a web UI for visualizing intermediate agent steps.",
             "Mentored an intern on a large-scale, full factorial experiment investigating Pareto-optimal configurations for draft quality and latency.",
             "Profiled high pod memory usage and introduced lazy module loading, reducing time at peak memory from 86.4\\% to 68\\% of runtime.",
             "\\textbf{Technology:} Python, Litestar, Google ADK, React, Rust, TypeScript, Tailwind"
